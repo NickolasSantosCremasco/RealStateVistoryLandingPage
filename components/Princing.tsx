@@ -14,7 +14,7 @@ export default function PricingSection() {
         </svg>
       ),
       title: 'COMPACTO & STUDIO',
-      pricePrefix: '',
+      pricePrefix: 'A partir de ',
       price: 'R$ 229',
 
       features: [
@@ -36,7 +36,7 @@ export default function PricingSection() {
         </svg>
       ),
       title: 'PADRÃO / INTERMEDIÁRIO',
-      pricePrefix: '',
+      pricePrefix: 'A partir de ',
       price: 'R$ 329',
 
       features: [
